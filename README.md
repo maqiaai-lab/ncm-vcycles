@@ -4,13 +4,15 @@
 
 <p align="center">
   <a href="paper/main.pdf"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b.svg" alt="Paper" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24701337"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24701337-1682D4.svg" alt="DOI" /></a>
   <a href="https://arxiv.org/abs/2610.14162"><img src="https://img.shields.io/badge/NCM-arXiv%3A2610.14162-b31b1b.svg" alt="NCM paper" /></a>
   <a href="https://github.com/HazyResearch/ncm"><img src="https://img.shields.io/badge/NCM-code-181717.svg?logo=github" alt="NCM code" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT license" /></a>
 </p>
 
 Code, result files and paper for *A Song of Coarse and Fine: V-Cycles and Soft Decisions for Next-Concept Models*
-(Tomás Rodrigues, maqia). The paper is in [`paper/main.pdf`](paper/main.pdf).
+(Tomás Rodrigues, maqia). The paper is in [`paper/main.pdf`](paper/main.pdf) and on Zenodo:
+[doi:10.5281/zenodo.24701337](https://doi.org/10.5281/zenodo.24701337).
 
 [Next-Concept Modeling](https://arxiv.org/abs/2610.14162) (NCM) generates text coarse to fine. At each level it
 predicts a distribution over discrete codes, keeps one code per position, conditions the next level on that choice
@@ -330,7 +332,11 @@ the public NCM release.
   title  = {A Song of Coarse and Fine: V-Cycles and Soft Decisions for Next-Concept Models},
   author = {Rodrigues, Tom{\'a}s},
   year   = {2026},
-  note   = {maqia}
+  month  = nov,
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.24701337},
+  url    = {https://doi.org/10.5281/zenodo.24701337},
+  note   = {Preprint}
 }
 ```
 

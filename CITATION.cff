@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "A Song of Coarse and Fine: V-Cycles and Soft Decisions for Next-Concept Models"
+type: software
+authors:
+  - family-names: Rodrigues
+    given-names: "Tomás"
+    affiliation: maqia
+    orcid: "https://orcid.org/0009-0000-7180-4709"
+repository-code: "https://github.com/maqiaai-lab/ncm-vcycles"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Song of Coarse and Fine: V-Cycles and Soft Decisions for Next-Concept Models"
+  authors:
+    - family-names: Rodrigues
+      given-names: "Tomás"
+      affiliation: maqia
+      orcid: "https://orcid.org/0009-0000-7180-4709"
+  year: 2026
+  month: 11
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24701337"
+  url: "https://doi.org/10.5281/zenodo.24701337"
+  status: preprint
